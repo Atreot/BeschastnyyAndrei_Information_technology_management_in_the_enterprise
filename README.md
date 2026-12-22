@@ -1,0 +1,1 @@
+Ссылка на запись защиты проекта: https://disk.yandex.ru/d/9aWR8uEL-4V4zQ
